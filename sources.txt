@@ -1,0 +1,6 @@
+# Approved gameplay sources — one video per line:
+#   URL  [START-END ...]  [| caption]  [# comment]
+# Windows (e.g. 2:10-5:30) limit where clips are taken from; caption is optional.
+# Add entries with:  python -m f1gen --add-source URL --windows "2:10-5:30" --caption "Suzuka, 1997"
+
+https://www.youtube.com/watch?v=1zPjWHlK26Y  5:00-9:00  | Suzuka, 2011  # F1 2011 | CBF 360 - Season 6 / Round 7 : Japan — iExTa
